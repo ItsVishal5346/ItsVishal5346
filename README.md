@@ -1,27 +1,33 @@
 # Vishal Kakade
 
-**BE student in Artificial Intelligence and Data Science at Savitribai Phule Pune University**
+**BE Artificial Intelligence and Data Science student · Savitribai Phule Pune University**
 
-I build software around questions I can test. How well does a model classify an unfamiliar movie review? Can a simulated robot reach a goal on a map? Those questions have led me to work with Python, neural networks and robotics, alongside web applications that help people explore data and review decisions.
+I enjoy building software that turns practical problems into working prototypes. My work spans Python, machine learning, web applications and robotics, with a focus on understanding how each part works and documenting what the results do—and do not—show.
 
-I’m looking for internship and graduate opportunities in machine learning, Python development and software engineering.
+I'm open to AI/ML, Python development and software engineering internship opportunities.
 
-## Selected work
+## Selected projects
 
-| Project | What to explore |
+| Project | What it demonstrates |
 | --- | --- |
-| [Movie review sentiment analysis](https://github.com/ItsVishal5346/Movie-review-sentiment-analysis) | How tokenization and a bidirectional LSTM turn IMDb reviews into predictions, and how validation accuracy changed during training. |
-| [ROS 2 navigation](https://github.com/ItsVishal5346/level01_ros_assignment/tree/feature/testbed-navigation) | Separate map, localization and navigation launches for a simulated robot, with [logs and screenshots from a recorded trial](https://github.com/ItsVishal5346/level01_ros_assignment/tree/feature/testbed-navigation/evidence). |
-| [BidSure](https://github.com/ItsVishal5346/Bid-Compliance) | An academic React prototype that follows a bid from submission to officer review using fictional records and simulated checks. |
-| [CryptoVision](https://github.com/ItsVishal5346/crypto-dashboard) | A Next.js dashboard that brings CoinGecko market data, candlestick charts and currency conversion into one interface. |
-| [ESP32 emergency alert device](https://github.com/ItsVishal5346/WomenSafety_Device) | A MicroPython prototype that turns a button press into voice and SMS requests through Twilio. |
+| [CryptoVision – Cryptocurrency Dashboard](https://github.com/ItsVishal5346/crypto-dashboard) | A Next.js and TypeScript dashboard using CoinGecko market data, historical charts and currency conversion. |
+| [ROS 2 Testbed Navigation](https://github.com/ItsVishal5346/level01_ros_assignment/tree/feature/testbed-navigation) | Separate map, localization and Nav2 launch stages for a simulated robot, with recorded test logs and screenshots. |
+| [BidSure – Bid Compliance Prototype](https://github.com/ItsVishal5346/Bid-Compliance) | A React and TypeScript prototype for tender submission, document review and procurement-officer workflows using fictional records. |
+| [Movie Review Sentiment Analysis](https://github.com/ItsVishal5346/Movie-review-sentiment-analysis) | An IMDb review classification experiment using tokenization and a bidirectional LSTM. |
+| [ESP32 Emergency Alert Device](https://github.com/ItsVishal5346/WomenSafety_Device) | A MicroPython prototype that uses an ESP32 button input to request voice and SMS notifications through Twilio. |
 
-## Tools I use
+## Technical toolkit
 
-- **Machine learning and data** — Python, TensorFlow, Keras, NumPy, pandas, Matplotlib and Jupyter
-- **Web applications** — TypeScript, JavaScript, React, Next.js, Vite and Tailwind CSS
-- **Robotics and hardware** — ROS 2, Nav2, Gazebo, RViz, ESP32 and MicroPython
+- **Programming and data:** Python, JavaScript, TypeScript, NumPy, pandas, Matplotlib
+- **Machine learning and vision:** PyTorch, TensorFlow, Keras, OpenCV, Grounding DINO
+- **LLM and retrieval:** Hugging Face Transformers, Ollama, FAISS, embeddings, RAG and tool calling
+- **Web development:** React, Next.js, Vite, Tailwind CSS, Flask
+- **Data and persistence:** SQLite, SQLAlchemy
+- **Robotics and hardware:** ROS 2, Nav2, Gazebo, RViz, ESP32, MicroPython
+- **Tools:** Git, GitHub, Jupyter, VS Code
 
-I’m currently interested in evaluating NLP models on unseen data and building applications that handle unreliable network connections gracefully.
+## What I'm learning
+
+I'm interested in evaluating machine-learning systems carefully, building useful AI-assisted workflows and making applications reliable beyond the happy path.
 
 [LinkedIn](https://www.linkedin.com/in/vishal-kakade-bb2a91343/) · [GitHub](https://github.com/ItsVishal5346)
